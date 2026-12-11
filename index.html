@@ -31,14 +31,11 @@
   .col { flex: 0 0 auto; text-align: center; }
   .name { font-family: Jost, sans-serif; font-weight: 500; font-size: calc(var(--row-h) * 0.62);
            line-height: var(--row-h); color: var(--text); white-space: nowrap; padding: 0 6px; }
-  /* the page (Rob, 11 Dec 2026): name top left and contact bottom right, each 1/8 of the width from both edges;
-     the line in capitals in the centre */
-  main { position: relative; z-index: 1; font-family: Jost, sans-serif; font-weight: 500; color: #2a0c18; }
-  main h1, main h2 { font-weight: 700; margin: 0; }
+  /* the page */
+  main { position: relative; z-index: 1; font-family: Jost, sans-serif; font-weight: 500; color: #2a0c18;
+          margin: 0 auto; max-width: 40rem; padding: 3rem 1.5rem; }
+  main h1, main h2 { font-weight: 700; }
   main a { color: inherit; }
-  .name-corner { position: fixed; top: 12.5vw; left: 12.5vw; }
-  .tagline { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); margin: 0; text-align: center; }
-  .contact { position: fixed; bottom: 12.5vw; right: 12.5vw; }
 </style>
 </head>
 <body>
@@ -2189,9 +2186,12 @@
   fitNames();
 </script>
   <main>
-    <h1 class="name-corner">rhythm audio labs</h1>
-    <p class="tagline">CREATIVE TECHNOLOGIES FOR THE DIGITAL AGE</p>
-    <h2 class="contact"><a href="mailto:rhythmaudiolabs@gmail.com">contact</a></h2>
+    <h1>rhythm audio labs</h1>
+
+    <h2>about</h2>
+    <p>Creative Technologies for the Digital Age</p>
+
+    <h2><a href="mailto:rhythmaudiolabs@gmail.com">contact</a></h2>
   </main>
 </body>
 </html>
